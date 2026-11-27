@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1080" role="img" aria-label="Архитектура Gird the Grid">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#78838d"/></marker></defs>
+<rect width="1800" height="1080" fill="white"/>
+<rect x="300" y="135" width="1070" height="780" rx="14" fill="#f7fbff" stroke="#83b1ef" stroke-width="2"/>
+<rect x="1430" y="135" width="320" height="780" rx="14" fill="#f5f5f5" stroke="#9aa0a6" stroke-width="2"/>
+<path d="M 240 250 H 290 V 285 H 340" fill="none" stroke="#d08427" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M 240 395 H 290 V 285 H 340" fill="none" stroke="#78838d" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M 240 535 H 290 V 285 H 340" fill="none" stroke="#78838d" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M 570 285 H 600 V 285 H 630" fill="none" stroke="#2870c7" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M 880 285 H 915 V 280 H 950" fill="none" stroke="#2870c7" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M 880 285 H 915 V 465 H 950" fill="none" stroke="#2870c7" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M 570 477.5 H 600 V 477.5 H 630" fill="none" stroke="#d08427" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M 630 477.5 H 600 V 285 H 570" fill="none" stroke="#d08427" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M 1125 340 V 465 H 1125 V 590" fill="none" stroke="#2870c7" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M 900 477.5 H 925 V 652.5 H 950" fill="none" stroke="#d08427" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M 755 335 V 477.5 H 455 V 620" fill="none" stroke="#2870c7" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M 765 620 V 480 H 1125 V 340" fill="none" stroke="#2870c7" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M 1300 832.5 H 1380 V 767.5 H 1460" fill="none" stroke="#78838d" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M 1300 832.5 H 1380 V 505 H 1460" fill="none" stroke="#78838d" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<path d="M 1120 780 V 570 H 1590 V 360" fill="none" stroke="#78838d" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<path d="M 950 652.5 H 745 V 1000 H 540" fill="none" stroke="#78838d" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M 270 740 H 305 V 477.5 H 340" fill="none" stroke="#78838d" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="50" y="200" width="190" height="100" rx="10" fill="#fff2e6" stroke="#e69b3e" stroke-width="2"/>
+<rect x="50" y="350" width="190" height="90" rx="10" fill="#f5f5f5" stroke="#a0a0a0" stroke-width="2"/>
+<rect x="50" y="490" width="190" height="90" rx="10" fill="#f5f5f5" stroke="#a0a0a0" stroke-width="2"/>
+<rect x="50" y="690" width="220" height="100" rx="10" fill="#f5f5f5" stroke="#a0a0a0" stroke-width="2"/>
+<rect x="340" y="235" width="230" height="100" rx="10" fill="#ffffff" stroke="#729ed5" stroke-width="2"/>
+<rect x="630" y="235" width="250" height="100" rx="10" fill="#e7f0ff" stroke="#2a6dcc" stroke-width="2"/>
+<rect x="950" y="220" width="350" height="120" rx="10" fill="#fff2e6" stroke="#e69b3e" stroke-width="2"/>
+<rect x="340" y="415" width="230" height="125" rx="10" fill="#ffffff" stroke="#729ed5" stroke-width="2"/>
+<rect x="630" y="415" width="270" height="125" rx="10" fill="#fff2e6" stroke="#e69b3e" stroke-width="2"/>
+<rect x="950" y="415" width="350" height="100" rx="10" fill="#ffffff" stroke="#729ed5" stroke-width="2"/>
+<rect x="340" y="620" width="230" height="100" rx="10" fill="#ffffff" stroke="#729ed5" stroke-width="2"/>
+<rect x="630" y="620" width="270" height="100" rx="10" fill="#ffffff" stroke="#729ed5" stroke-width="2"/>
+<rect x="950" y="590" width="350" height="125" rx="10" fill="#e7f0ff" stroke="#2a6dcc" stroke-width="2"/>
+<rect x="940" y="780" width="360" height="105" rx="10" fill="#e7f0ff" stroke="#2a6dcc" stroke-width="2"/>
+<rect x="1460" y="240" width="260" height="120" rx="10" fill="#ffffff" stroke="#9aa0a6" stroke-width="2"/>
+<rect x="1460" y="450" width="260" height="110" rx="10" fill="#ffffff" stroke="#9aa0a6" stroke-width="2"/>
+<rect x="1460" y="710" width="260" height="115" rx="10" fill="#ffffff" stroke="#9aa0a6" stroke-width="2"/>
+<rect x="320" y="970" width="220" height="60" rx="10" fill="#f5f5f5" stroke="#a0a0a0" stroke-width="2"/>
+<text x="60" y="68" fill="#202124" font-family="Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start">
+<tspan x="60" dy="0">Gird the Grid — контейнеры, данные и границы доверия</tspan>
+</text>
+<text x="145" y="245" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+<tspan x="145" dy="0">OT-контур клиента</tspan>
+<tspan x="145" dy="20">SCADA / RTU / реле</tspan>
+</text>
+<text x="145" y="390" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="145" dy="0">AMI / MDM</tspan>
+<tspan x="145" dy="20">показания счётчиков</tspan>
+</text>
+<text x="145" y="520" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="145" dy="0">GIS / OMS / CIS</tspan>
+<tspan x="145" dy="20">топология, аварии,</tspan>
+<tspan x="145" dy="20">клиенты</tspan>
+</text>
+<text x="160" y="725" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="160" dy="0">Люди клиента</tspan>
+<tspan x="160" dy="20">диспетчер · аналитик ·</tspan>
+<tspan x="160" dy="20">администратор · ИБ</tspan>
+</text>
+<text x="318" y="164" fill="#202124" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">
+<tspan x="318" dy="0">ПЛОЩАДКА КЛИЕНТА  ·  автономный runtime, данные и аудит</tspan>
+</text>
+<text x="455" y="270" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="455" dy="0">Адаптеры OT / IT</tspan>
+<tspan x="455" dy="20">протоколы, нормализация,</tspan>
+<tspan x="455" dy="20">буфер</tspan>
+</text>
+<text x="755" y="270" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+<tspan x="755" dy="0">Шина событий</tspan>
+<tspan x="755" dy="20">партиции · replay ·</tspan>
+<tspan x="755" dy="20">backpressure</tspan>
+</text>
+<text x="1125" y="265" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+<tspan x="1125" dy="0">Monitoring &amp; Alerting</tspan>
+<tspan x="1125" dy="20">правила · алерты · эскалация</tspan>
+<tspan x="1125" dy="20">цель 99,99 %; p95 ≤ 2 с</tspan>
+</text>
+<text x="455" y="452.5" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="455" dy="0">Web / Mobile + API</tspan>
+<tspan x="455" dy="20">SSO · MFA · роли</tspan>
+<tspan x="455" dy="20">мобильный доступ без</tspan>
+<tspan x="455" dy="20">команд</tspan>
+</text>
+<text x="765" y="452.5" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+<tspan x="765" dy="0">Command &amp; Control</tspan>
+<tspan x="765" dy="20">права · interlock ·</tspan>
+<tspan x="765" dy="20">подтверждение</tspan>
+<tspan x="765" dy="20">ответ оборудования + аудит</tspan>
+</text>
+<text x="1125" y="460" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="1125" dy="0">Read model / дашборды</tspan>
+<tspan x="1125" dy="20">цель p95 ≤ 5 с</tspan>
+</text>
+<text x="455" y="665" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="455" dy="0">Аналитика + отчёты</tspan>
+<tspan x="455" dy="20">асинхронный контур</tspan>
+</text>
+<text x="765" y="665" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="765" dy="0">Конфигурация и правила</tspan>
+<tspan x="765" dy="20">штат · тарифы · алерты</tspan>
+</text>
+<text x="1125" y="637.5" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="1125" dy="0">Хранилища клиента</tspan>
+<tspan x="1125" dy="20">time-series · PostgreSQL · WORM-аудит</tspan>
+<tspan x="1125" dy="20">отчёты / пакеты</tspan>
+</text>
+<text x="1120" y="817.5" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="1120" dy="0">Sync / update agent</tspan>
+<tspan x="1120" dy="20">исходящий mTLS · очередь · pull</tspan>
+<tspan x="1120" dy="20">проверка подписи · окно · откат</tspan>
+</text>
+<text x="1448" y="164" fill="#202124" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">
+<tspan x="1448" dy="0">ВЕНДОР  ·  жизненный цикл</tspan>
+<tspan x="1448" dy="20">продукта</tspan>
+</text>
+<text x="1590" y="285" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="1590" dy="0">Control plane</tspan>
+<tspan x="1590" dy="20">лицензии · шаблоны</tspan>
+<tspan x="1590" dy="20">метаданные релизов</tspan>
+</text>
+<text x="1590" y="500" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="1590" dy="0">Репозиторий пакетов</tspan>
+<tspan x="1590" dy="20">подпись · SBOM · canary</tspan>
+</text>
+<text x="1590" y="752.5" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="1590" dy="0">Состояние установок</tspan>
+<tspan x="1590" dy="20">метрики и поддержка</tspan>
+<tspan x="1590" dy="20">без оперативных команд</tspan>
+</text>
+<text x="430" y="1005" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="430" dy="0">SIEM клиента</tspan>
+</text>
+<g font-family="Arial, sans-serif" font-size="15" fill="#4b5563"><line x1="650" y1="1045" x2="700" y2="1045" stroke="#2870c7" stroke-width="3"/><text x="710" y="1051">данные</text><line x1="820" y1="1045" x2="870" y2="1045" stroke="#d08427" stroke-width="3"/><text x="880" y="1051">команды</text><line x1="1010" y1="1045" x2="1060" y2="1045" stroke="#78838d" stroke-width="3" stroke-dasharray="7 5"/><text x="1070" y="1051">обмен с вендором по инициативе площадки</text></g>
+</svg>

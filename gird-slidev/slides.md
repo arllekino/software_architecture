@@ -294,13 +294,13 @@ layout: brand-diagram
 ```mermaid
 sequenceDiagram
   participant D as Диспетчер
-  participant C as Сервис команд
-  participant L as Аудит
-  participant A as Адаптер
+  participant C as Обработка команд
+  participant L as Журнал действий
+  participant A as Связь с сетью
   participant O as Оборудование
   D->>C: Выбор и подтверждение операции
-  Note over C: Проверка прав и допустимости
-  C->>L: Сохранить намерение и ID операции
+  Note over C: Проверка прав и условий
+  C->>L: Записать действие и номер операции
   L-->>C: Запись подтверждена
   C->>A: Передать команду
   A->>O: Выполнить операцию
@@ -377,15 +377,15 @@ layout: brand-diagram
 ```mermaid
 sequenceDiagram
   participant V as Вендор
-  participant A as Агент площадки
+  participant A as Программа обновления
   participant K as Администратор
   participant R as Программа
-  Note over V: Подписанный пакет
-  A->>V: Запросить доступный релиз
-  V-->>A: Метаданные и пакет
+  Note over V: Файл с подписью
+  A->>V: Запросить доступное обновление
+  V-->>A: Описание и файл обновления
   Note over A: Проверить подпись и совместимость
-  K->>A: Подтвердить окно установки
-  A->>R: Установить и проверить здоровье
+  K->>A: Разрешить время установки
+  A->>R: Установить и проверить работу
   R-->>A: Результат проверки
   A->>V: Сообщить статус
 ```

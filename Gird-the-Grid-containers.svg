@@ -9,7 +9,11 @@
 <path d="M 340 505 H 282 V 718 H 270"/>
 </g>
 <g font-family="Arial,sans-serif" font-size="16" fill="#075a50" text-anchor="middle">
-<text x="1092" y="376">алерт</text><text x="725" y="372">измерения и активные алерты</text>
+<text x="1092" y="376">
+<tspan x="1092" dy="0">предупреждение</tspan>
+</text><text x="725" y="372">
+<tspan x="725" dy="0">измерения и предупреждения</tspan>
+</text>
 </g>
 <path d="M 240 250 H 290 V 285 H 340" fill="none" stroke="#d08427" stroke-width="2"  marker-end="url(#arrow)"/>
 <path d="M 240 395 H 290 V 285 H 340" fill="none" stroke="#78838d" stroke-width="2"  marker-end="url(#arrow)"/>
@@ -47,98 +51,102 @@
 <rect x="1460" y="710" width="260" height="115" rx="10" fill="#ffffff" stroke="#9aa0a6" stroke-width="2"/>
 <rect x="320" y="970" width="220" height="60" rx="10" fill="#f5f5f5" stroke="#a0a0a0" stroke-width="2"/>
 <text x="60" y="68" fill="#202124" font-family="Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start">
-<tspan x="60" dy="0">Gird the Grid — контейнеры, данные и границы доверия</tspan>
+<tspan x="60" dy="0">Gird the Grid — устройство системы</tspan>
 </text>
 <text x="145" y="245" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
-<tspan x="145" dy="0">OT-контур клиента</tspan>
-<tspan x="145" dy="20">SCADA / RTU / реле</tspan>
+<tspan x="145" dy="0">Оборудование сети</tspan>
+<tspan x="145" dy="20">Датчики и реле</tspan>
 </text>
 <text x="145" y="390" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
-<tspan x="145" dy="0">AMI / MDM</tspan>
-<tspan x="145" dy="20">показания счётчиков</tspan>
+<tspan x="145" dy="0">Счётчики</tspan>
+<tspan x="145" dy="20">Сбор показаний</tspan>
 </text>
 <text x="145" y="520" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
-<tspan x="145" dy="0">GIS / OMS / CIS</tspan>
-<tspan x="145" dy="20">топология, аварии,</tspan>
-<tspan x="145" dy="20">клиенты</tspan>
+<tspan x="145" dy="0">Другие системы</tspan>
+<tspan x="145" dy="20">Карта сети, аварии,</tspan>
+<tspan x="145" dy="20">данные потребителей</tspan>
 </text>
 <text x="160" y="725" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
-<tspan x="160" dy="0">Люди клиента</tspan>
-<tspan x="160" dy="20">диспетчер · аналитик ·</tspan>
-<tspan x="160" dy="20">администратор · ИБ</tspan>
+<tspan x="160" dy="0">Пользователи</tspan>
+<tspan x="160" dy="20">Диспетчер, аналитик,</tspan>
+<tspan x="160" dy="20">администратор, безопасность</tspan>
 </text>
 <text x="318" y="164" fill="#202124" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">
-<tspan x="318" dy="0">ПЛОЩАДКА КЛИЕНТА  ·  автономный runtime, данные и аудит</tspan>
+<tspan x="318" dy="0">ПЛОЩАДКА КЛИЕНТА — программа, данные и журнал действий</tspan>
 </text>
 <text x="455" y="270" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
-<tspan x="455" dy="0">Адаптеры OT / IT</tspan>
-<tspan x="455" dy="20">протоколы, нормализация,</tspan>
-<tspan x="455" dy="20">буфер</tspan>
+<tspan x="455" dy="0">Приём данных</tspan>
+<tspan x="455" dy="20">Общий формат</tspan>
+<tspan x="455" dy="20">Временное хранение</tspan>
 </text>
 <text x="755" y="270" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
-<tspan x="755" dy="0">Шина событий</tspan>
-<tspan x="755" dy="20">партиции · replay ·</tspan>
-<tspan x="755" dy="20">backpressure</tspan>
+<tspan x="755" dy="0">Очередь событий</tspan>
+<tspan x="755" dy="20">Хранение и повторная</tspan>
+<tspan x="755" dy="20">доставка данных</tspan>
 </text>
-<text x="1125" y="265" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
-<tspan x="1125" dy="0">Monitoring &amp; Alerting</tspan>
-<tspan x="1125" dy="20">правила · алерты · эскалация</tspan>
-<tspan x="1125" dy="20">цель 99,99 %; p95 ≤ 2 с</tspan>
+<text x="1125" y="255" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+<tspan x="1125" dy="0">Наблюдение и предупреждения</tspan>
+<tspan x="1125" dy="20">Правила и уведомления</tspan>
+<tspan x="1125" dy="20">Цель — доступность 99,99 %</tspan>
+<tspan x="1125" dy="20">95 % предупреждений — до 2 с</tspan>
 </text>
 <text x="455" y="452.5" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
-<tspan x="455" dy="0">Web / Mobile + API</tspan>
-<tspan x="455" dy="20">SSO · MFA · роли</tspan>
-<tspan x="455" dy="20">мобильный доступ без</tspan>
-<tspan x="455" dy="20">команд</tspan>
+<tspan x="455" dy="0">Экраны на ПК и телефоне</tspan>
+<tspan x="455" dy="20">Вход и проверка прав</tspan>
+<tspan x="455" dy="20">С телефона — просмотр</tspan>
+<tspan x="455" dy="20">и настройки</tspan>
 </text>
 <text x="765" y="452.5" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
-<tspan x="765" dy="0">Command &amp; Control</tspan>
-<tspan x="765" dy="20">права · interlock ·</tspan>
-<tspan x="765" dy="20">подтверждение</tspan>
-<tspan x="765" dy="20">ответ оборудования + аудит</tspan>
+<tspan x="765" dy="0">Управление оборудованием</tspan>
+<tspan x="765" dy="20">Права и проверка операции</tspan>
+<tspan x="765" dy="20">Подтверждение диспетчера</tspan>
+<tspan x="765" dy="20">Результат и журнал действий</tspan>
 </text>
 <text x="1125" y="460" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
-<tspan x="1125" dy="0">Read model / дашборды</tspan>
-<tspan x="1125" dy="20">цель p95 ≤ 5 с</tspan>
+<tspan x="1125" dy="0">Данные для дашборда</tspan>
+<tspan x="1125" dy="20">95 % обновлений экрана — до 5 с</tspan>
 </text>
 <text x="455" y="665" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
-<tspan x="455" dy="0">Аналитика + отчёты</tspan>
-<tspan x="455" dy="20">асинхронный контур</tspan>
+<tspan x="455" dy="0">Аналитика и отчёты</tspan>
+<tspan x="455" dy="20">Расчёты в фоне</tspan>
 </text>
 <text x="765" y="665" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
-<tspan x="765" dy="0">Конфигурация и правила</tspan>
-<tspan x="765" dy="20">штат · тарифы · алерты</tspan>
+<tspan x="765" dy="0">Настройки и правила</tspan>
+<tspan x="765" dy="20">Штат, тарифы, предупреждения</tspan>
 </text>
-<text x="1125" y="637.5" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<text x="1125" y="627.5" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
 <tspan x="1125" dy="0">Хранилища клиента</tspan>
-<tspan x="1125" dy="20">time-series · PostgreSQL · WORM-аудит</tspan>
-<tspan x="1125" dy="20">отчёты / пакеты</tspan>
+<tspan x="1125" dy="20">Измерения с датой и временем</tspan>
+<tspan x="1125" dy="20">Настройки и журнал действий</tspan>
+<tspan x="1125" dy="20">Отчёты и обновления</tspan>
 </text>
 <text x="1120" y="817.5" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
-<tspan x="1120" dy="0">Sync / update agent</tspan>
-<tspan x="1120" dy="20">исходящий mTLS · очередь · pull</tspan>
-<tspan x="1120" dy="20">проверка подписи · окно · откат</tspan>
+<tspan x="1120" dy="0">Получение обновлений</tspan>
+<tspan x="1120" dy="20">Защищённое соединение с вендором</tspan>
+<tspan x="1120" dy="20">Проверка подписи и времени установки</tspan>
 </text>
 <text x="1448" y="164" fill="#202124" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">
-<tspan x="1448" dy="0">ВЕНДОР  ·  жизненный цикл</tspan>
-<tspan x="1448" dy="20">продукта</tspan>
+<tspan x="1448" dy="0">ВЕНДОР — обновления</tspan>
+<tspan x="1448" dy="20">и сопровождение</tspan>
 </text>
 <text x="1590" y="285" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
-<tspan x="1590" dy="0">Control plane</tspan>
-<tspan x="1590" dy="20">лицензии · шаблоны</tspan>
-<tspan x="1590" dy="20">метаданные релизов</tspan>
+<tspan x="1590" dy="0">Управление поставками</tspan>
+<tspan x="1590" dy="20">Лицензии и шаблоны</tspan>
+<tspan x="1590" dy="20">Список доступных обновлений</tspan>
 </text>
-<text x="1590" y="500" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
-<tspan x="1590" dy="0">Репозиторий пакетов</tspan>
-<tspan x="1590" dy="20">подпись · SBOM · canary</tspan>
+<text x="1590" y="490" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="1590" dy="0">Хранилище обновлений</tspan>
+<tspan x="1590" dy="20">Подпись и список компонентов</tspan>
+<tspan x="1590" dy="20">Пробная установка у клиента</tspan>
 </text>
 <text x="1590" y="752.5" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
-<tspan x="1590" dy="0">Состояние установок</tspan>
-<tspan x="1590" dy="20">метрики и поддержка</tspan>
-<tspan x="1590" dy="20">без оперативных команд</tspan>
+<tspan x="1590" dy="0">Установки клиентов</tspan>
+<tspan x="1590" dy="20">Показатели работы и поддержка</tspan>
+<tspan x="1590" dy="20">Статус программы</tspan>
 </text>
-<text x="430" y="1005" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
-<tspan x="430" dy="0">SIEM клиента</tspan>
+<text x="430" y="995" fill="#202124" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">
+<tspan x="430" dy="0">Система безопасности</tspan>
+<tspan x="430" dy="20">клиента</tspan>
 </text>
 <g font-family="Arial, sans-serif" font-size="15" fill="#4b5563"><line x1="650" y1="1045" x2="700" y2="1045" stroke="#2870c7" stroke-width="3"/><text x="710" y="1051">данные</text><line x1="820" y1="1045" x2="870" y2="1045" stroke="#d08427" stroke-width="3"/><text x="880" y="1051">команды</text><line x1="1010" y1="1045" x2="1060" y2="1045" stroke="#78838d" stroke-width="3" stroke-dasharray="7 5"/><text x="1070" y="1051">обмен с вендором по инициативе площадки</text></g>
 </svg>

@@ -14,9 +14,9 @@ const report = []
 const deck = await parse(await fs.readFile('slides.md', 'utf8'))
 const diagramFiles = {
   'Зачем прогнозировать нагрузку': 'load-scenario',
-  'Citadel как вариант runtime': 'citadel',
+  'Основное приложение и сервисы': 'citadel',
   'Границы ответственности': 'architecture',
-  'Измерение и алерт до диспетчера': 'telemetry',
+  'Измерение и предупреждение до диспетчера': 'telemetry',
   'Подтверждённая команда': 'commands',
   'Получение обновления': 'updates',
 }

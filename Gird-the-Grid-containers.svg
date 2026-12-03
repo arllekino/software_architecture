@@ -3,6 +3,14 @@
 <rect width="1800" height="1080" fill="white"/>
 <rect x="300" y="135" width="1070" height="780" rx="14" fill="#f7fbff" stroke="#83b1ef" stroke-width="2"/>
 <rect x="1430" y="135" width="320" height="780" rx="14" fill="#f5f5f5" stroke="#9aa0a6" stroke-width="2"/>
+<g fill="none" stroke="#087e70" stroke-width="3" marker-end="url(#arrow)">
+<path d="M 1050 340 V 415"/>
+<path d="M 950 445 H 934 V 379 H 455 V 415"/>
+<path d="M 340 505 H 282 V 718 H 270"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="16" fill="#075a50" text-anchor="middle">
+<text x="1092" y="376">алерт</text><text x="725" y="372">измерения и активные алерты</text>
+</g>
 <path d="M 240 250 H 290 V 285 H 340" fill="none" stroke="#d08427" stroke-width="2"  marker-end="url(#arrow)"/>
 <path d="M 240 395 H 290 V 285 H 340" fill="none" stroke="#78838d" stroke-width="2"  marker-end="url(#arrow)"/>
 <path d="M 240 535 H 290 V 285 H 340" fill="none" stroke="#78838d" stroke-width="2"  marker-end="url(#arrow)"/>

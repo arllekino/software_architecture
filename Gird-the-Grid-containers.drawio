@@ -41,6 +41,9 @@
         <mxCell id="e15" value="pull: лицензия / шаблоны" style="endArrow=block;startArrow=block;html=1;dashed=1;strokeColor=#6b737c;fontSize=14;" edge="1" parent="1" source="sync" target="control"><mxGeometry relative="1" as="geometry"/></mxCell>
         <mxCell id="e16" value="события ИБ" style="endArrow=block;html=1;strokeColor=#6b737c;fontSize=14;" edge="1" parent="1" source="stores" target="siem"><mxGeometry relative="1" as="geometry"/></mxCell>
         <mxCell id="e17" value="рабочий интерфейс" style="endArrow=block;html=1;strokeColor=#6b737c;fontSize=14;" edge="1" parent="1" source="users" target="api"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e18" value="алерт" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#087e70;" edge="1" parent="1" source="monitor" target="read"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e19" value="измерения и активные алерты" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#087e70;" edge="1" parent="1" source="read" target="api"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="934" y="379"/><mxPoint x="455" y="379"/></Array></mxGeometry></mxCell>
+        <mxCell id="e20" value="отображение" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#087e70;" edge="1" parent="1" source="api" target="users"><mxGeometry relative="1" as="geometry"/></mxCell>
       </root>
     </mxGraphModel>
   </diagram>

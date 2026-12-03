@@ -1,0 +1,12 @@
+/* Keep the template typography and reserve the full diagram area. */
+.brand-slide h1 { font-size: 35px; }
+.brand-cover h1 { font-size: 58px; }
+.brand-slide table { font-size: 17px; }
+.brand-slide table td { padding-top: 16px; padding-bottom: 16px; }
+.brand-slide .brand-metric-value { font-size: 52px; }
+.diagram-stage .brand-sequence { width: 100%; }
+.load-scenario { height: 235px !important; margin: 10px 0 12px; }
+.workload-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.workload-metrics .brand-metric { margin: 5px 0 14px; }
+.workload-metrics .brand-metric-value { font-size: 41px; }
+.brand-slide:has(.workload-metrics) td { padding-top: 9px; padding-bottom: 9px; }

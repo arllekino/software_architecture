@@ -1,0 +1,7 @@
+.DS_Store
+.idea/
+**/node_modules/
+**/.checks/
+gird-slidev/dist/
+gird-slidev/.slidev/
+gird-slidev/Gird-the-Grid.pdf
